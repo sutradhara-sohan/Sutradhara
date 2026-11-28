@@ -37,6 +37,28 @@ Website for Sutradhara Artelier. Next.js (App Router) + TypeScript + Tailwind v4
 - `format.mjs` (PostToolUse) — runs Prettier on edited files.
 - `check.mjs` (Stop) — runs lint + typecheck; failure sends errors back to Claude.
 
+## Skills
+
+Plugins are declared in `.claude/settings.json` (`extraKnownMarketplaces` + `enabledPlugins`). Claude Code asks to install them when you trust this folder.
+
+| Skill set         | Source                                                                                | Use for                                       |
+| ----------------- | ------------------------------------------------------------------------------------- | --------------------------------------------- |
+| ponytail          | DietrichGebert/ponytail                                                               | Smallest correct change; no over-building     |
+| mattpocock-skills | mattpocock/skills                                                                     | TypeScript and engineering workflows          |
+| i-have-adhd       | ayghri/i-have-adhd                                                                    | Answer-first, scannable replies               |
+| superpowers       | obra/superpowers                                                                      | Brainstorm, plan, TDD, debugging, code review |
+| agent-skills      | addyosmani/agent-skills                                                               | Spec-to-ship engineering lifecycle            |
+| impeccable        | pbakaus/impeccable                                                                    | UI design quality                             |
+| diagram-design    | cathrynlavery/diagram-design                                                          | Diagrams                                      |
+| humanizer         | blader/humanizer                                                                      | Remove AI tone from text                      |
+| asd-ste100        | danyuchn/asd-ste100-skill                                                             | ASD-STE100 Simplified Technical English       |
+| security-audit    | cloudflare/security-audit-skill (vendored in `.claude/skills/`, MIT)                  | Security review before release                |
+| graphify          | safishamsi/graphify (global install: `uv tool install graphifyy && graphify install`) | Codebase knowledge graph                      |
+
+### Writing text
+
+For docs, README, PR text and site copy: write in ASD-STE100 style (short sentences, active voice, one instruction per sentence), then run humanizer so the text reads naturally. Site copy must keep the brand voice; the owner approves final copy.
+
 ## Session routine
 
 1. Read `docs/TASKS.md` and the last entry of `docs/PROGRESS.md`.

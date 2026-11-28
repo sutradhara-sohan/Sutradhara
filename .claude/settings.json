@@ -1,5 +1,27 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "ponytail": { "source": { "source": "github", "repo": "DietrichGebert/ponytail" } },
+    "mattpocock": { "source": { "source": "github", "repo": "mattpocock/skills" } },
+    "i-have-adhd": { "source": { "source": "github", "repo": "ayghri/i-have-adhd" } },
+    "superpowers-dev": { "source": { "source": "github", "repo": "obra/superpowers" } },
+    "diagram-design": { "source": { "source": "github", "repo": "cathrynlavery/diagram-design" } },
+    "addy-agent-skills": { "source": { "source": "github", "repo": "addyosmani/agent-skills" } },
+    "impeccable": { "source": { "source": "github", "repo": "pbakaus/impeccable" } },
+    "humanizer": { "source": { "source": "github", "repo": "blader/humanizer" } },
+    "asd-ste100-skill": { "source": { "source": "github", "repo": "danyuchn/asd-ste100-skill" } }
+  },
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "mattpocock-skills@mattpocock": true,
+    "i-have-adhd@i-have-adhd": true,
+    "superpowers@superpowers-dev": true,
+    "diagram-design@diagram-design": true,
+    "agent-skills@addy-agent-skills": true,
+    "impeccable@impeccable": true,
+    "humanizer@humanizer": true,
+    "asd-ste100@asd-ste100-skill": true
+  },
   "permissions": {
     "allow": [
       "Bash(npm run dev)",
