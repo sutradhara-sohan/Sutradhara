@@ -2,6 +2,10 @@
 
 Newest entry first. One entry per session.
 
+## 2026-12-13 — Remove Jekyll workflow
+
+- Removed `.github/workflows/jekyll-gh-pages.yml`. The site is Next.js and deploys on Vercel.
+
 ## 2026-11-28 — Dev setup (#2)
 
 - Scaffolded Next.js 16.4 (App Router, TypeScript, Tailwind v4, ESLint) with npm.

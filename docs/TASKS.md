@@ -16,3 +16,4 @@
 ## Done
 
 - [x] Dev setup: Next.js scaffold, placeholder page, Vercel config, Claude rules and hooks (#2)
+- [x] Remove unused Jekyll GitHub Pages workflow
